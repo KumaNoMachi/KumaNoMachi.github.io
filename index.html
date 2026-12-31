@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Steven Griffin, game artist</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Steven Griffin is a game artist in Finland and Head of Art on Horse Racing Manager.">
+<link rel="icon" type="image/png" href="media/icon.png">
+<link rel="canonical" href="https://kumanomachi.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://kumanomachi.github.io/">
+<meta property="og:title" content="Steven Griffin, game artist">
+<meta property="og:description" content="Steven Griffin is a game artist in Finland and Head of Art on Horse Racing Manager.">
+<meta property="og:image" content="https://kumanomachi.github.io/media/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <a class="name" href="#start">Steven Griffin</a>
+  <nav aria-label="Page">
+    <a href="#hrm">Horse Racing Manager</a>
+    <a href="#headsurf">Headsurf</a>
+    <a href="#tools">Tools</a>
+    <a href="#models">Models</a>
+    <a href="#quiver">Quiver</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="start">
+
+<img class="hero" src="media/japan.png" width="2400" height="1350" alt="Pixel art: three racehorses gallop past cherry trees in bloom, with Mount Fuji and tall white clouds behind them">
+
+<section class="wrap intro">
+  <h1>I'm Steven Griffin, a game artist in Finland.</h1>
+  <p>I'm Head of Art on Horse Racing Manager. I also design, work in Godot and make my own tools.</p>
+</section>
+
+<section id="hrm">
+  <div class="wrap head">
+    <h2>Horse Racing Manager</h2>
+    <p>Fully out on Steam. 342 reviews, 90% positive. Made at Sheep Meadow Road Games, where I'm Head of Art. <a href="https://store.steampowered.com/app/2740170/Horse_Racing_Manager/">See it on Steam</a></p>
+  </div>
+
+  <div class="full">
+    <div id="course" class="course" role="img"></div>
+    <div class="wrap bar">
+      <div id="course-buttons" class="buttons" role="group" aria-label="Course"></div>
+      <button type="button" data-motion>Pause</button>
+    </div>
+  </div>
+  <p class="wrap note">I draw the courses in layers. The game stacks them and moves each one at its own speed.</p>
+
+  <div class="wrap stack">
+    <img class="wide" src="media/grandstand-day.png" width="2400" height="1350" loading="lazy" alt="Three horses pass a grandstand with people sitting in it, a fir tree on the left">
+    <div class="two">
+      <img src="media/meeting.png" width="2880" height="1620" loading="lazy" alt="Two horses on a country course under a huge cloud">
+      <img src="media/snow.png" width="2628" height="1479" loading="lazy" alt="Three horses racing in snow past snow-covered fir trees">
+    </div>
+  </div>
+
+  <div class="wrap block">
+    <h3>Build a horse</h3>
+    <div class="builder">
+      <div id="horse-box" class="horse-box"><div id="horse" class="sprite big" role="img" aria-label="The horse you put together"></div></div>
+      <div>
+        <div class="buttons" role="group" aria-label="Pace">
+          <button type="button" data-gait="gallop" aria-pressed="true">Gallop</button>
+          <button type="button" data-gait="idle" aria-pressed="false">Stand</button>
+          <button type="button" id="horse-random">Random</button>
+        </div>
+        <div id="horse-form" class="form"></div>
+      </div>
+    </div>
+    <div id="horse-steps" class="steps"></div>
+    <p class="note">These are layers from the game: 58 coats and 24 patterns, plus markings, manes, tack and silks.</p>
+  </div>
+
+  <div class="wrap block">
+    <h3>Light and weather</h3>
+    <div class="clip">
+      <video id="weather" src="media/race.mp4" poster="media/race.jpg" width="1280" height="600" muted loop playsinline preload="metadata" aria-label="A race at night, in daylight, in rain and at dusk"></video>
+      <button type="button" data-motion>Pause</button>
+    </div>
+    <p class="note">I built this in a test scene with a dial for everything. Then the team and I put it in the game.</p>
+  </div>
+
+  <div class="wrap block">
+    <h3>Trophies</h3>
+    <div class="trophies" role="img" aria-label="Eight trophies in gold, silver and bronze"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <p class="note">9 cups, 11 pairs of handles, 5 stems and 2 bases, in three metals. The game puts them together.</p>
+  </div>
+</section>
+
+<section id="headsurf">
+  <div class="wrap head">
+    <h2>Headsurf</h2>
+    <p>A shooter where you surf across the heads of a zombie horde. Also from Sheep Meadow Road Games, not out yet. I did the interface, the skies, the canyon map and a lot of the gun feel.</p>
+  </div>
+  <div class="wrap stack">
+    <img class="wide" src="media/headsurf-carnage.jpg" width="1920" height="1080" loading="lazy" alt="First-person view over hundreds of zombies under an acid green storm. Two of them leap overhead, the words Slaughter and Carnage drip in red, and an old computer monitor wrapped in veins shows the combo">
+    <img class="wide" src="media/headsurf-blast.jpg" width="1920" height="1080" loading="lazy" alt="A grenade goes off in the middle of the horde, with the words Massacre and Extinction in red">
+    <p class="note">Toxic Storm is one of eight skies that can roll in during a run.</p>
+  </div>
+</section>
+
+<section id="tools" class="tools">
+  <div class="wrap head">
+    <h2>Tools</h2>
+    <p>I made these because I needed them. AI wrote most of the code. I decide how they work, and I use them on my own art.</p>
+  </div>
+
+  <div class="wrap block">
+    <h3>Normal Map Generator</h3>
+    <div class="lamp-demo">
+      <div class="lamp-box"><canvas id="lamp" class="lamp" tabindex="0" role="img" aria-label="A shiba dog in the dark, lit by a lamp. Move the lamp with the pointer or the arrow keys."></canvas></div>
+      <div>
+        <p>Move the lamp. The tool made the normal map from my drawing, so the dog catches light from any side.</p>
+        <div class="buttons" role="group" aria-label="View">
+          <button type="button" data-view="lit" aria-pressed="true">With light</button>
+          <button type="button" data-view="map" aria-pressed="false">Normal map</button>
+          <button type="button" data-view="flat" aria-pressed="false">My drawing</button>
+          <button type="button" data-motion>Pause</button>
+        </div>
+        <p class="note">The shiba is one of the stable pets in Horse Racing Manager.</p>
+      </div>
+    </div>
+    <img class="wide shot" src="media/normal-map-tool.png" width="2400" height="1560" loading="lazy" alt="The Normal Map Generator window: the shiba drawn in colour on the left of a divider, its normal map on the right, ten frames below and sliders on both sides">
+    <p class="note">It takes single sprites, sheets and GIFs. When I save in Aseprite, the map updates by itself.</p>
+  </div>
+
+  <div class="wrap block">
+    <h3>Object Paint Kit</h3>
+    <img class="wide shot" src="media/paint-kit.jpg" width="1566" height="628" loading="lazy" alt="Aseprite with a hydrant texture on the left and the same hydrant in 3D on the right">
+    <p class="note">I paint a 3D model in Aseprite and see it change next to my drawing.</p>
+  </div>
+
+  <div class="wrap block">
+    <h3>VFX Pixel Render</h3>
+    <div class="fx-box"><canvas id="fx" role="img" aria-label="A white puff of smoke in pixel art that shoots up and settles"></canvas></div>
+    <div class="bar">
+      <p class="note flush">Cuts a clip into single effects and turns each one into a pixel-art sprite.</p>
+      <button type="button" data-motion>Pause</button>
+    </div>
+    <img class="wide shot" src="media/vfx-tool.png" width="2400" height="1380" loading="lazy" alt="The Export tab of VFX Pixel Render: one white puff in pixel art in the middle, export choices on the left, the list of effects and 32 colours on the right">
+  </div>
+</section>
+
+<section id="models">
+  <div class="wrap head">
+    <h2>Models</h2>
+    <p>Two real machines, built to size in Blender and ready for Godot. The starting gate follows its patent. The Patriot launcher follows an Army manual and photos.</p>
+  </div>
+  <div class="wrap stack">
+    <img class="wide" src="media/patriot-side.jpg" width="2240" height="1260" loading="lazy" alt="Side view of a sand-coloured Patriot missile launcher on its trailer, the left part rendered and the rest in wireframe">
+    <div class="two">
+      <img src="media/patriot-angle.jpg" width="1920" height="1080" loading="lazy" alt="The Patriot launcher from the front corner, launch boxes raised">
+      <img src="media/patriot-rear.jpg" width="1920" height="1080" loading="lazy" alt="Rear view of the Patriot launcher, half rendered and half wireframe">
+    </div>
+    <img class="wide" src="media/gate-front.jpg" width="2400" height="720" loading="lazy" alt="Front view of a green racing starting gate with fourteen numbered stalls, half rendered and half wireframe">
+    <div class="two">
+      <img src="media/gate-stalls.jpg" width="1920" height="1080" loading="lazy" alt="The front doors of the starting gate up close, with springs, chains, latches and white stall numbers">
+      <img src="media/gate-end.jpg" width="1920" height="1080" loading="lazy" alt="End view of the starting gate with its wheels, half rendered and half wireframe">
+    </div>
+    <img class="wide" src="media/gate-angle.jpg" width="2240" height="1260" loading="lazy" alt="The whole starting gate from the corner, standing on its wheels">
+  </div>
+</section>
+
+<section id="quiver" class="night">
+  <div class="wrap head">
+    <h2>Quiver</h2>
+    <p>A co-op horror game I started, in development with a small team. You carry a crying doll through New York in 1925. It shows you where to look, and it gives you away. I do the design, the level and the enemies.</p>
+  </div>
+  <div class="wrap stack">
+    <div class="two tall">
+      <img src="media/quiver-church.jpg" width="1400" height="1750" loading="lazy" alt="A brownstone church with a tall spire at the end of a street at dusk, its windows glowing violet">
+      <img src="media/quiver-church-tower.jpg" width="1400" height="1750" loading="lazy" alt="The church tower up close: a round window, louvred bell openings and stone turrets against a purple sky">
+    </div>
+    <img class="wide" src="media/quiver-church-door.jpg" width="2240" height="1260" loading="lazy" alt="The church door: a deep pointed arch with wooden doors, four steps and a street lamp on either side">
+  </div>
+  <div class="wrap stack later">
+    <img class="wide" src="media/quiver-firehouse.jpg" width="2240" height="1260" loading="lazy" alt="An old firehouse on a street corner at night, with three wooden gates, an eight-sided tower and a steep slate roof. Steam rises from the street on both sides">
+    <div class="two">
+      <img src="media/quiver-firehouse-gates.jpg" width="1600" height="900" loading="lazy" alt="The firehouse gates under a street lamp, with a subway entrance further down the street">
+      <img src="media/quiver-firehouse-roof.jpg" width="1600" height="900" loading="lazy" alt="The firehouse roof up close: stone gables, dormers, green slate and an iron railing along the top">
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="wrap" id="contact">
+  <h2>Contact</h2>
+  <p class="mail"><a href="mailto:stevengriffiti@gmail.com">stevengriffiti@gmail.com</a></p>
+  <p class="links"><a href="https://www.artstation.com/steven_griffin">ArtStation</a> <a href="https://store.steampowered.com/app/2740170/Horse_Racing_Manager/">Steam</a></p>
+  <p>I live in Lahti. The tools aren't public yet, so write to me if you want to try one.</p>
+</footer>
+
+<script src="js/horse-data.js"></script>
+<script src="js/lamp-data.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>
